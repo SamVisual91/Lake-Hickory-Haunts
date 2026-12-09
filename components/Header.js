@@ -95,7 +95,14 @@ export function Header() {
                 setFaqOpen(false);
               }}
             >
-              <Image src="/assets/logo-2026-15-years-octopus.png" alt="Lake Hickory Haunts 2026 logo" width={2048} height={1375} priority />
+              <Image
+                src="/assets/lake-hickory-haunts-header-logo.png"
+                alt="Lake Hickory Haunts"
+                width={3967}
+                height={2172}
+                sizes="186px"
+                priority
+              />
             </Link>
 
             <button
