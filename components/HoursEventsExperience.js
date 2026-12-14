@@ -217,7 +217,7 @@ export function HoursEventsExperience() {
 
       {isOffSeason ? (
         <section className="hx-offseason-schedule" aria-label="2027 hours and events updates">
-          <p>Stay tune for Updates on our</p>
+          <p>Stay tuned for updates on our</p>
           <strong>2027 Hours and Events!</strong>
         </section>
       ) : (
@@ -350,23 +350,18 @@ export function HoursEventsExperience() {
           </p>
         </div>
 
-        {isOffSeason ? (
-          <div className="hx-offseason-schedule hx-offseason-schedule--events" aria-label="2027 hours and events updates">
-            <p>Stay tune for Updates on our</p>
-            <strong>2027 Hours and Events!</strong>
+        {!isOffSeason && (
+          <div className="live-events-lineup">
+            <div className="live-events-grid">
+              {featuredEvents.map((event) => (
+                <article className="live-events-card" key={event.name}>
+                  {event.timing ? <p className="live-events-card-time">{event.timing}</p> : null}
+                  <h3>{event.name}</h3>
+                  <p>{event.description}</p>
+                </article>
+              ))}
+            </div>
           </div>
-        ) : (
-        <div className="live-events-lineup">
-          <div className="live-events-grid">
-            {featuredEvents.map((event) => (
-              <article className="live-events-card" key={event.name}>
-                {event.timing ? <p className="live-events-card-time">{event.timing}</p> : null}
-                <h3>{event.name}</h3>
-                <p>{event.description}</p>
-              </article>
-            ))}
-          </div>
-        </div>
         )}
       </section>
     </section>

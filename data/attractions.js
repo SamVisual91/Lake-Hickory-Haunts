@@ -701,11 +701,6 @@ if (shipwrecked) {
   shipwrecked.detailVideoEmbedUrl = "https://www.youtube.com/embed/N4NyvVtRmeM?controls=1&rel=0&modestbranding=1&playsinline=1";
   shipwrecked.detailVideoSrc = "/assets/shipwrecked-trailer.mp4";
   shipwrecked.detailVideoType = "video/mp4";
-  shipwrecked.videoUpdate = [
-    { type: "label", text: "Attraction Update:" },
-    { type: "feature", text: "Shipwrecked Reimagined & Expanded" },
-    "Shipwrecked is being upgraded and expanded up into the air, over the water, and on the ground with all-new scenes, mind-blowing special effects, and so much more. Get ready to be immersed into this thrilling pirate adventure like never before! Featuring a brand new walkthrough pirate ship floating on the water, multi-level saloon, seaside cove, and a town crawling with undead pirates.",
-  ];
   shipwrecked.description = [
       { type: "title", text: "Stormy Secrets at Sea" },
       {
@@ -734,12 +729,6 @@ if (aquaphobia) {
     ...(aquaphobia.gallery ?? []),
   ];
   aquaphobia.subtitle = null;
-  aquaphobia.videoUpdate = [
-    { type: "label", text: "Attraction Update:" },
-    { type: "feature", text: "Aquaphobia Expansion" },
-    "Aquaphobia's sunken, possessed village is being expanded and improved this year with an all-new Fishing Hut in the town. Be on the lookout for more surprise upgrades and improvements in your journey!",
-    "STAY TUNED to see what's coming to Lake Hickory Haunts 2026! Follow our social media pages for updates and sneak peeks on our upcoming 15th Year of Fear.",
-  ];
   aquaphobia.description = [
     { type: "title", text: "The Sunken Fishing Village Has Risen" },
     "Years ago, a prosperous fishing village on the shores of Lake Hickory Haunts ended up destroying the lake's ecosystem by taking what they could get their greedy hands on while dumping more and more trash into the waters. A vicious water monster known as Vodyanoi was FURIOUS. After destroying their dam, flooding the village, and dragging many villagers into his underwater dwelling to serve him as slaves, the village has risen from the depths!",
@@ -819,11 +808,6 @@ if (descent) {
   descent.selectorImage = "/assets/descent-logo-bottom.jpg";
   descent.selectorImageAlt = "Descent attraction logo";
   descent.heroBannerImage = "/assets/descent-hero-banner.webp";
-  descent.videoUpdate = [
-    { type: "label", text: "Attraction Update:" },
-    { type: "feature", text: "Descent Expansion" },
-    "The last section of our underground (Yes, it's actually underground!) attraction, Descent, is being expanded once again after the new 50ft overwater steel bridge and Spider Cave two years ago with an all-new massive abandoned mine and a cavern known as \"The Relic\"! Be prepared to experience the scares in the eerie, creature-ridden caves like never before. Don't let the beauty and realisticness of the stalactites and all-inspiring cave formations distract you from the bat caves, spiders, and abominations hiding all around you, waiting to strike!",
-  ];
   descent.description = [
     { type: "title", text: "Unparalleled Horror Experiences" },
     "Awe inspiring rock formations, water caverns, and many more wonders have attracted people to Descent for years... Now, even more discoveries have been made... If you're able to survive the journey through the claustrophobic Spider Cave and across the 50ft Steel Bridge Over Water, you'll descend into an astonishing cave system 12 feet underground (yes, actually). Although you're surrounded by wondrous beauty once making it through the sewers, you'll soon realize that the crawly things lurking in the dark are far more evolved from human nature than you imagined!",

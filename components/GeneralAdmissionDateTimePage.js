@@ -275,7 +275,7 @@ export function GeneralAdmissionDateTimePage({ titleClassName, initialDate = nul
           <div className="ga2-main ga2-main-lite">
             {isOffSeason ? (
               <section className="ga2-offseason-schedule" aria-label="2027 ticket schedule updates">
-                <p>Stay tune for Updates on our</p>
+                <p>Stay tuned for updates on our</p>
                 <strong>2027 tickets schedule!</strong>
               </section>
             ) : (
@@ -383,7 +383,7 @@ export function GeneralAdmissionDateTimePage({ titleClassName, initialDate = nul
 
                         {isOffSeason ? (
                           <span className="ga2-ticket-info-action is-unavailable" aria-disabled="true">
-                            Stay tune for updates
+                            Stay tuned for updates
                           </span>
                         ) : (
                           <a

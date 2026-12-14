@@ -13293,10 +13293,6 @@ h1 {
     0 0 28px rgba(140, 242, 69, 0.18);
 }
 
-.hx-offseason-schedule--events {
-  margin: 28px 0 0;
-}
-
 .hx-panel,
 .hx-detail-panel {
   position: relative;
@@ -14471,6 +14467,7 @@ h1 {
   padding: 20px 22px;
   border: 0;
   background: transparent;
+  cursor: pointer;
   color: #ffffff;
   text-align: left;
   font-size: 1.02rem;
@@ -14486,9 +14483,12 @@ h1 {
 }
 
 .faq-exp-qa-answer {
-  display: grid;
   gap: 10px;
   padding: 0 22px 22px;
+}
+
+.faq-exp-qa-answer:not([hidden]) {
+  display: grid;
 }
 
 .faq-exp-qa-answer p {

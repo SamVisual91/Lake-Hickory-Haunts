@@ -6,7 +6,7 @@ const midwayBoxes = [
   {
     title: "4d Asylum",
     tone: "purple",
-    description: "Experience sensory terror in this thrilling walkthrough!",
+    description: "Experience sensory terror in this thrilling ride!",
     image: "/assets/visit-4d-asylum-card.png",
     icon: "/assets/visit-4d-asylum-icon.png",
   },

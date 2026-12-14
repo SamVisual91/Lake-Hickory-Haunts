@@ -648,7 +648,7 @@ export function FaqRulesExperience() {
                     <button
                       type="button"
                       className="faq-exp-qa-trigger"
-                      onClick={() => setOpenQuestionId(item.id)}
+                      onClick={() => setOpenQuestionId((currentId) => currentId === item.id ? null : item.id)}
                       aria-expanded={isOpen}
                       aria-controls={`faq-answer-${item.id}`}
                     >
