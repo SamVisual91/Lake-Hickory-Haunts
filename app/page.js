@@ -9,6 +9,9 @@ import { buildMetadata, staticPageSeo } from "../lib/seo";
 
 export const metadata = buildMetadata(staticPageSeo.home);
 
+// Re-enable once the next season's featured attractions are ready.
+const showWhatsNew = false;
+
 export default function HomePage() {
   return (
     <main className="page-shell home-page-shell">
@@ -42,12 +45,16 @@ export default function HomePage() {
           </div>
         </div>
         <HeroEventSlider />
-        <p className="hero-season-label">WHAT&apos;S NEW THIS YEAR</p>
-        <div className="hero-tabs">
-          <Link className="hero-tab is-active" href="/attractions/shipwrecked">Shipwrecked</Link>
-          <Link className="hero-tab" href="/attractions/descent">Descent</Link>
-          <Link className="hero-tab" href="/attractions/aquaphobia">Aquaphobia Expansion</Link>
-        </div>
+        {showWhatsNew && (
+          <>
+            <p className="hero-season-label">WHAT&apos;S NEW THIS YEAR</p>
+            <div className="hero-tabs">
+              <Link className="hero-tab is-active" href="/attractions/shipwrecked">Shipwrecked</Link>
+              <Link className="hero-tab" href="/attractions/descent">Descent</Link>
+              <Link className="hero-tab" href="/attractions/aquaphobia">Aquaphobia Expansion</Link>
+            </div>
+          </>
+        )}
       </section>
 
       <section className="page-width stack home-reveal home-promo-section">
